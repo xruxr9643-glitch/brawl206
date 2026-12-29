@@ -1,0 +1,12 @@
+MIDlet-Name: Brawl 206
+MIDlet-Version: 1.0.0
+MIDlet-Vendor: Brawl206
+MIDlet-Jar-URL: Brawl206.jar
+MIDlet-Jar-Size: 0
+MIDlet-1: Brawl 206, /icon.png, BrawlMIDlet
+MIDlet-Icon: /icon.png
+MicroEdition-Configuration: CLDC-1.1
+MicroEdition-Profile: MIDP-2.0
+Nokia-MIDlet-Category: Game
+Nokia-MIDlet-Original-Display-Size: 240,320
+Nokia-MIDlet-Target-Display-Size: 240,320
